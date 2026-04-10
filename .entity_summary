@@ -1,0 +1,3 @@
+- Kamera-Verwaltung (kamera_verwaltung): kamera_name[string/text], standort[string/text], kamera_url[string/url], abrufintervall[lookup/select], beschreibung[string/textarea], aktiv[bool]
+- Bildarchiv (bildarchiv): kamera[applookup/select], aufnahmezeitpunkt[date/datetimeminute], bild[file], standort_info[string/text], bildqualitaet[lookup/radio], notizen[string/textarea]
+  → kamera links to app_id 69d8fda4a073da2147ec6aad
